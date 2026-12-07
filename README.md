@@ -11,4 +11,4 @@
 - [`korean-parcel-tracking`](https://github.com/lead788/korean-parcel-tracking) — 택배사와 운송장번호로 배송 상태를 조회하는 Node.js 라이브러리
 - [`korean-ocr`](https://github.com/lead788/korean-ocr) — 이미지 속 한글·영문 글자를 인식하는 OCR Node.js 라이브러리
 
-전체 목록은 [awesome-korean-api](https://github.com/lead788/awesome-korean-api) 에서 볼 수 있습니다.
+에이픽 인증키 하나로 모든 API를 쓸 수 있습니다 — [apick.app](https://apick.app/?utm_source=github&utm_medium=profile&utm_campaign=lead788). 전체 목록은 [awesome-korean-api](https://github.com/lead788/awesome-korean-api) 에서 볼 수 있습니다.
